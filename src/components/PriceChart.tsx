@@ -17,7 +17,6 @@ import { formatCurrency } from '@/lib/calculations';
 interface DataPoint {
   date: string;
   value: number;
-  [key: string]: string | number;
 }
 
 interface PriceChartProps {
